@@ -222,6 +222,7 @@
         font-size: 1rem;
         color: var(--ink);
       }
+      .entry p + p { margin-top: 0.7em; }
       /* 最新エントリの目印 */
       .entry--latest { border-color: var(--pink); }
       .entry--latest::after { color: var(--pink); }
@@ -285,8 +286,17 @@
 
       <ol class="entries">
         <li class="entry entry--latest">
+          <p class="entry-date"><time datetime="2026-11-30">2026年11月30日</time></p>
+          <h2>のべ400ダウンロード突破！<span class="latest-tag">最新</span></h2>
+          <p>リリースから18日目で、のべ400ダウンロードを突破しました！</p>
+          <p>今日だけで43件も増えました。個人APK配布のみで、広告もなしでここまで来られたのは、見つけてくれたみなさんのおかげです。</p>
+          <p>次の目標は500ダウンロードです。やる子と一緒に、これからも証拠集めのお手伝いをがんばります。</p>
+          <p>ダウンロードしてくれたみなさん、広めてくれたみなさん、本当にありがとうございます！</p>
+        </li>
+
+        <li class="entry">
           <p class="entry-date"><time datetime="2026-11-22">2026年11月22日</time></p>
-          <h2>使い方動画をリニューアルしました<span class="latest-tag">最新</span></h2>
+          <h2>使い方動画をリニューアルしました</h2>
           <p>使い方動画をリニューアルしました。開示 やる子が解説する本編動画（19秒）になって、公式ページではスマホフレームで再生できます。</p>
         </li>
 

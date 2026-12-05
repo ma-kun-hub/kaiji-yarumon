@@ -784,6 +784,23 @@
       .terms p { margin: 0 0 8px; }
       .terms ul { margin: 0 0 8px; padding-left: 1.3em; }
 
+      /* お問い合わせ */
+      .contact-btn {
+        display: flex; align-items: center; justify-content: center; gap: 10px;
+        max-width: 460px;
+        margin: 4px auto 0;
+        min-height: 56px;
+        padding: 13px 18px;
+        background: linear-gradient(180deg, #ff8fb5, var(--pink-deep));
+        color: #fff;
+        text-decoration: none;
+        font-weight: 800; font-size: 1.08rem;
+        border-radius: 16px;
+        box-shadow: 0 5px 0 #c23a6e, 0 12px 20px rgba(194, 58, 110, 0.3);
+        transition: transform 0.1s ease, box-shadow 0.1s ease;
+      }
+      .contact-btn:active { transform: translateY(3px); box-shadow: 0 2px 0 #c23a6e, 0 7px 12px rgba(194, 58, 110, 0.28); }
+
       /* ダウンロード（下部） */
       .dl-section {
         margin-top: 52px;
@@ -1002,6 +1019,9 @@
             <li><a class="nav" href="#terms">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2" fill="#b9a7e6"/><path d="M8.5 8h7M8.5 12h7M8.5 16h4.5" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg>
               利用規約<span class="go">→</span></a></li>
+            <li><a class="nav" href="#contact">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5" fill="#f2709c"/><path d="M4 7.5l8 5.5 8-5.5" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              お問い合わせ<span class="go">→</span></a></li>
             <li><a class="nav" href="#download">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v11m0 0l-4.5-4.5M12 14l4.5-4.5" stroke="#43b581" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 17v3h16v-3" stroke="#43b581" stroke-width="2.4" stroke-linecap="round"/></svg>
               ダウンロード<span class="go">→</span></a></li>
@@ -1272,6 +1292,20 @@
           <h3>7. 規約の変更</h3>
           <p>本規約は必要に応じて変更されることがあります。変更後の規約は、このページに掲載した時点で効力を持つものとします。</p>
         </div>
+        <p class="back-menu-wrap"><a class="back-menu" href="#menu">↑ おへやメニューにもどる</a></p>
+      </section>
+
+      <!-- お問い合わせ -->
+      <section class="block" id="contact">
+        <div class="sec-head">
+          <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5" fill="#fff"/><path d="M4 7.5l8 5.5 8-5.5" stroke="#f2709c" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <h2>お問い合わせ</h2>
+        </div>
+        <p class="sec-lead">アプリへのご意見・ご質問はこちらから。内容を確認のうえ、返信します。</p>
+        <a class="contact-btn" href="https://forms.gle/N4844iGZczmZxKNP7" target="_blank" rel="noopener">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5" stroke="#fff" stroke-width="2"/><path d="M4 7.5l8 5.5 8-5.5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          お問い合わせフォームを開く
+        </a>
         <p class="back-menu-wrap"><a class="back-menu" href="#menu">↑ おへやメニューにもどる</a></p>
       </section>
     </main>

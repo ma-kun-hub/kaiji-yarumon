@@ -301,6 +301,13 @@
         color: var(--ink);
       }
       .entry p + p { margin-top: 0.7em; }
+      .entry a {
+        color: var(--pink-deep);
+        font-weight: 700;
+        word-break: break-all;
+      }
+      .entry a:hover { text-decoration-thickness: 2px; }
+      .entry a:focus-visible { outline: 3px solid var(--pink); outline-offset: 2px; }
       /* 最新エントリの目印 */
       .entry--latest { border-color: var(--pink); }
       .entry--latest::after { color: var(--pink); }
@@ -373,8 +380,18 @@
 
       <ol class="entries">
         <li class="entry entry--latest">
+          <p class="entry-date"><time datetime="2026-12-09">2026年12月9日</time></p>
+          <h2>のべ500ダウンロード突破！<span class="latest-tag">最新</span></h2>
+          <p>リリースから27日目で、のべ500ダウンロードを突破しました！</p>
+          <p>個人で作ったアプリを、個人APK配布のみでここまで届けられたのは、見つけてくれたみなさん、広めてくれたみなさんのおかげです。本当にありがとうございます！</p>
+          <p>あわせて、最新版 v1.23 を公開しました。画面下にバナー広告が1つ入るようになりましたが、集めた証拠はこれまで通り、あなたの端末の中だけに保存されます。</p>
+          <p>次の目標は1,000ダウンロードです。これからも、やる子と一緒に証拠集めのお手伝いをがんばります。</p>
+          <p>ダウンロード数は、GitHubの公開データ（<a href="https://api.github.com/repos/ma-kun-hub/kaiji-yarumon/releases" target="_blank" rel="noopener noreferrer">https://api.github.com/repos/ma-kun-hub/kaiji-yarumon/releases</a>）でどなたでも確認できます。</p>
+        </li>
+
+        <li class="entry">
           <p class="entry-date"><time datetime="2026-12-05">2026年12月5日</time></p>
-          <h2>お問い合わせフォームを追加しました<span class="latest-tag">最新</span></h2>
+          <h2>お問い合わせフォームを追加しました</h2>
           <p>公式ページに「お問い合わせ」を追加しました。アプリへのご意見・ご質問は、フォームから送ることができます。開発者まーくんのXアカウントからも受け付けています。</p>
           <p>あわせて、この開発日記にも開発者のプロフィールを載せました。</p>
         </li>

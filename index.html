@@ -108,10 +108,22 @@
       }
       .site-title .sub {
         margin: 12px 0 0;
-        color: #5b3542;
+        color: #fff;
         font-weight: 800;
         font-size: clamp(1.05rem, 4vw, 1.45rem);
-        text-shadow: 0 1px 0 rgba(255,255,255,0.6);
+        letter-spacing: 0.03em;
+        -webkit-text-stroke: 1.5px #dd3f7d;
+        paint-order: stroke fill;
+        text-shadow:
+          2px 0 0 #dd3f7d, -2px 0 0 #dd3f7d,
+          0 2px 0 #dd3f7d, 0 -2px 0 #dd3f7d,
+          1.5px 1.5px 0 #dd3f7d, -1.5px 1.5px 0 #dd3f7d,
+          1.5px -1.5px 0 #dd3f7d, -1.5px -1.5px 0 #dd3f7d,
+          2px 1px 0 #dd3f7d, -2px 1px 0 #dd3f7d,
+          2px -1px 0 #dd3f7d, -2px -1px 0 #dd3f7d,
+          1px 2px 0 #dd3f7d, -1px 2px 0 #dd3f7d,
+          1px -2px 0 #dd3f7d, -1px -2px 0 #dd3f7d,
+          0 5px 0 rgba(194, 58, 110, 0.45);
       }
       .site-title .dl-ribbon {
         display: inline-block;

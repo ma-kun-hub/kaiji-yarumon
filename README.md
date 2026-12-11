@@ -1,4 +1,4 @@
-# 開示やるもんっ
+<p align="center"><img src="https://ma-kun-hub.github.io/kaiji-yarumon/logo.png" alt="開示やるもんっ" width="560"></p>
 
 インターネットで嫌なことがあったとき、泣き寝入りする前にできることがある。
 
